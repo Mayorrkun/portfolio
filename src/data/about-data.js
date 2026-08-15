@@ -1,37 +1,41 @@
 //Now Playing
-const nowPlaying = [
-    {
-        1: {
-            title: "Revelations: Persona",
+export const nowPlaying = [
+
+         {
+            id:1,
+             title: "Revelations: Persona",
             description: "persona 1",
-            imgUrl:"",
+            imgUrl:"../src/assets/imgs/Games/NowPlaying/revelations_persona.jpg",
 
         },
-        2: {
+        {
+            id:2,
             title: "Binary Domain",
             description: "binary domain",
-            imgUrl:"",
+            imgUrl:"../src/assets/imgs/Games/NowPlaying/binary_domain.jpg",
         },
-        3: {
+        {
+            id:3,
             title: "Final Fantasy VIII",
             description: "",
-            imgUrl:"",
+            imgUrl:"../src/assets/imgs/Games/NowPlaying/final_fantasy_8.jpg",
 
         },
-        4: {
+        {
+            id:4,
             title: "Persona 4 Golden",
             description: "Persona 4",
-            imgUrl:"",
+            imgUrl:"../src/assets/imgs/Games/NowPlaying/persona_4_golden.jpeg",
 
         },
-        5: {
+        {
+            id:5,
             title: "Resident Evil 5",
             description: "",
-            imgUrl:"",
+            imgUrl:"../src/assets/imgs/Games/NowPlaying/resident_evil_5.jpg",
 
         }
-
-    }
 ]
 
 // Have played = [];
+
